@@ -256,3 +256,7 @@ If you are a dev, investor, friend of open-source and interesting supporting AI 
 ## License
 
 BabyAGI is released under the MIT License. See the [LICENSE](LICENSE) file for more details.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
